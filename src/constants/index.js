@@ -18,7 +18,7 @@ Whether I am optimizing code performance for a member portal or interpreting lar
 
 export const EXPERIENCES = [
   {
-    year: "Part-time Contract: May 2026 - Aug 2026 | Co-op: Sep 2026 - Dec 2026",
+    year: "May 2026 - Dec 2026",
     role: "Website and Fundraising Systems Coordinator",
     company: "BC Greens",
     description: "Developed and maintained responsive website pages and interactive components using JavaScript, HTML, CSS, and WordPress. Managed fundraising infrastructure and data synchronization between Salesforce, DonorDrive, Marketing Cloud, and web platforms. Supported provincial election campaigns through candidate website development, data management, reporting, and CRM operations. Improved data integrity, automated administrative workflows, resolved technical issues, and documented internal processes to support fundraising and organizational efficiency.",
