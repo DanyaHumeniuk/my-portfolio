@@ -18,18 +18,50 @@ Whether I am optimizing code performance for a member portal or interpreting lar
 
 export const EXPERIENCES = [
   {
-  year: "Jan 2026 - Present",
-  role: "Software Engineering Intern",
-  company: "BC Greens",
-  description: "Architecting a secure Member Portal and automating data pipelines between Salesforce, Marketing Cloud, and WordPress. Developed custom SQL-based data extensions for targeted marketing segmentation and implemented robust API integrations for donor tracking and electoral data. Optimized CRM workflows by engineering automated synchronization between 123FormBuilder and Salesforce, significantly reducing manual data entry.",
-  technologies: ["Salesforce", "Marketing Cloud", "SQL", "PHP", "WordPress", "WP Fusion", "DonorDrive"],
+    year: "Part-time Contract: May 2026 - Aug 2026 | Co-op: Sep 2026 - Dec 2026",
+    role: "Website and Fundraising Systems Coordinator",
+    company: "BC Greens",
+    description: "Developed and maintained responsive website pages and interactive components using JavaScript, HTML, CSS, and WordPress. Managed fundraising infrastructure and data synchronization between Salesforce, DonorDrive, Marketing Cloud, and web platforms. Supported provincial election campaigns through candidate website development, data management, reporting, and CRM operations. Improved data integrity, automated administrative workflows, resolved technical issues, and documented internal processes to support fundraising and organizational efficiency.",
+    technologies: [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "WordPress",
+      "Salesforce",
+      "DonorDrive",
+      "Marketing Cloud",
+      "SQL",
+      "PHP",
+      "WP Fusion"
+    ],
   },
   {
-    year: "2022 - Present",
-    role: "Digital Editor/Salesperson",
+    year: "Jan 2026 - Apr 2026",
+    role: "Software Engineering Intern",
+    company: "BC Greens",
+    description: "Architected a secure Member Portal and automated data pipelines between Salesforce, Marketing Cloud, and WordPress. Developed custom SQL-based data extensions for targeted marketing segmentation and implemented API integrations for donor tracking and electoral data. Optimized CRM workflows by engineering automated synchronization between 123FormBuilder and Salesforce, reducing manual data entry and improving operational efficiency.",
+    technologies: [
+      "Salesforce",
+      "Marketing Cloud",
+      "SQL",
+      "PHP",
+      "JavaScript",
+      "WordPress",
+      "WP Fusion",
+      "REST APIs",
+      "123FormBuilder"
+    ],
+  },
+  {
+    year: "May 2022 - May 2026",
+    role: "Digital Editor / Salesperson",
     company: "Artina's Jewellery",
-    description: `Work as a digital editor at a jewellery store, responsible for photographing and editing product images for the website. Ensure that all jewellery listings are accurate and up to date. On select days, assist customers and sell jewellery in the store.`,
-    technologies: ["Photoshop", "Shopify Liquid"],
+    description: "Manage digital product content for an e-commerce website, including product photography, image editing, and maintaining accurate product listings. Support website content management through Shopify while providing personalized customer service and assisting with in-store sales.",
+    technologies: [
+      "Adobe Photoshop",
+      "Shopify",
+      "Liquid"
+    ],
   }
 ];
 
